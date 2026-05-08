@@ -1,0 +1,12 @@
+# GitHub Pages configuration (for project site)
+title: 艺术类研究生教育文献库
+description: 2014-2024 艺术类研究生教育研究文献收录 · Art Graduate Education Research Literature Collection
+baseurl: "/art-edu-research"
+url: "https://ivy-piggy.github.io"
+theme: null
+
+# Build settings
+markdown: kramdown
+exclude:
+  - Gemfile
+  - Gemfile.lock
